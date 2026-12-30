@@ -10,7 +10,7 @@
     {
       "id": "MACCI-MAIN",
       "name": "MACCI Main",
-      "count": 10455,
+      "count": 10617,
       "unit": "images",
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset",
       "license": "other (per-record)",
@@ -19,14 +19,14 @@
     {
       "id": "MACCI-CLOTHING",
       "name": "Myanmar Traditional Clothing",
-      "count": 508,
+      "count": 515,
       "unit": "images",
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing"
     },
     {
       "id": "MACCI-THANAKA",
       "name": "Myanmar Thanaka",
-      "count": 25,
+      "count": 32,
       "unit": "images",
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka"
     },
@@ -40,7 +40,7 @@
     {
       "id": "MACCI-THINGYAN",
       "name": "Myanmar Thingyan Water Festival",
-      "count": 67,
+      "count": 68,
       "unit": "images",
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival"
     },
