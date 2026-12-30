@@ -1,49 +1,76 @@
 {
   "creator": "Nang Htike Aung",
   "orcid": "0009-0006-4711-4533",
-  "doi": "10.5281/zenodo.25744373",
-  "version": "1.0.0",
+  "doi": "10.5281/zenodo.25788222",
+  "previous_doi": "10.5281/zenodo.25744373",
+  "version": "1.1",
   "generated": "2026-12-30",
+  "note": "Subset counts overlap the main dataset and each other; do not sum them. Licences are per record.",
   "datasets": [
     {
       "id": "MACCI-MAIN",
       "name": "MACCI Main",
       "count": 10455,
+      "unit": "images",
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset",
-      "license": "other (per-record)"
+      "license": "other (per-record)",
+      "doi": "10.5281/zenodo.25788222"
     },
     {
       "id": "MACCI-CLOTHING",
+      "name": "Myanmar Traditional Clothing",
       "count": 508,
+      "unit": "images",
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing"
     },
     {
       "id": "MACCI-THANAKA",
-      "count": 25
+      "name": "Myanmar Thanaka",
+      "count": 25,
+      "unit": "images",
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka"
     },
     {
       "id": "MACCI-ACHEIK",
-      "count": 10
+      "name": "Myanmar Acheik",
+      "count": 10,
+      "unit": "images",
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik"
     },
     {
       "id": "MACCI-THINGYAN",
-      "count": 67
+      "name": "Myanmar Thingyan Water Festival",
+      "count": 67,
+      "unit": "images",
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival"
     },
     {
       "id": "MACCI-LACQUERWARE",
-      "count": 17
+      "name": "Myanmar Lacquerware",
+      "count": 17,
+      "unit": "images",
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-lacquerware"
     },
     {
       "id": "MACCI-PERFORMING-ARTS",
-      "count": 163
+      "name": "Myanmar Performing Arts",
+      "count": 163,
+      "unit": "images",
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-performing-arts"
     },
     {
       "id": "MACCI-TRADITIONAL-KNOWLEDGE",
-      "count": 670
+      "name": "Myanmar Traditional Knowledge",
+      "count": 670,
+      "unit": "terms",
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-knowledge"
     },
     {
       "id": "MACCI-ORAL-TRADITIONS",
-      "count": 534
+      "name": "Myanmar Oral Traditions",
+      "count": 534,
+      "unit": "sentences",
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-oral-traditions"
     }
   ]
 }

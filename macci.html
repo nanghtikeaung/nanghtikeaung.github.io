@@ -1,9 +1,75 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>MACCI — Myanmar AI Cultural Contribution Initiative | Nang Htike Aung</title><meta name="description" content="MACCI by Nang Htike Aung: 10,455 Myanmar cultural images, bilingual glossary, benchmark, DOI 10.5281/zenodo.25744373"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"MACCI","creator":{"@type":"Person","name":"Nang Htike Aung","identifier":"https://orcid.org/0009-0006-4711-4533"},"identifier":"https://doi.org/10.5281/zenodo.25744373"}</script></head><body>
-<h1>MACCI — Myanmar AI Cultural Contribution Initiative</h1><p>Founder &amp; Creator: <strong>Nang Htike Aung</strong> · ORCID 0009-0006-4711-4533</p>
-<nav>Home · About · Cultural Knowledge Hub · Datasets · Research · Benchmark · AI Models · API · Researcher Directory · Contribute · Publications · Governance · News</nav>
-<h2>Datasets</h2><ul><li>Main 10,455 images — <a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset">Hugging Face</a></li><li>Clothing 508 · Thanaka 25 · Acheik 10 · Thingyan 67 · Lacquerware 17 · Performing Arts 163</li><li>Glossary 670 terms · Oral traditions 534 sentences</li></ul>
-<h2>Benchmark</h2><p>100 image prompts + 50 terminology/hallucination tasks. No scored baseline yet — scores only from reproducible human-rated tests.</p>
-<h2>API</h2><p><a href="api/v1/datasets.json">api/v1/datasets.json</a> · <a href="api/v1/categories.json">categories</a> · <a href="api/v1/search.json">search</a> · <a href="api/v1/benchmark.json">benchmark</a></p>
-<h2>Publications</h2><p>DOI <a href="https://doi.org/10.5281/zenodo.25744373">10.5281/zenodo.25744373</a> · SSRN 7885340 (under review)</p>
-<h2>Governance</h2><p>Per-record licences PD/CC0/CC BY/CC BY-SA. Verified vs pending-review clearly distinguished. No UNESCO endorsement claimed.</p>
-<footer>© Nang Htike Aung — MACCI. Cite: Nang Htike Aung (2026) MACCI, DOI 10.5281/zenodo.25744373.</footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MACCI — Myanmar AI Cultural Contribution Initiative | Nang Htike Aung</title>
+<meta name="description" content="MACCI v1.1 by Nang Htike Aung (ORCID 0009-0006-4711-4533): 10,455 Myanmar cultural images with bilingual captions and per-record licence provenance. DOI 10.5281/zenodo.25788222.">
+<link rel="canonical" href="https://nanghtikeaung.github.io/macci.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Myanmar AI Cultural Contribution Initiative (MACCI) Dataset v1.1",
+  "description": "10,455 Myanmar cultural images with bilingual Burmese-English captions and per-record source, creator and licence provenance. Licences are mixed per record (Public Domain, CC0, CC BY, CC BY-SA); the per-record registry governs each image.",
+  "url": "https://nanghtikeaung.github.io/macci.html",
+  "identifier": "https://doi.org/10.5281/zenodo.25788222",
+  "version": "1.1",
+  "creator": {"@type": "Person", "name": "Nang Htike Aung", "identifier": "https://orcid.org/0009-0006-4711-4533", "url": "https://nanghtikeaung.github.io/"},
+  "sameAs": ["https://doi.org/10.5281/zenodo.25788222", "https://zenodo.org/records/25788222", "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset", "https://github.com/nanghtikeaung/MACCI-Myanmar-AI-Cultural-Contribution"],
+  "isAccessibleForFree": true
+}
+</script>
+<style>body{font-family:Georgia,serif;max-width:860px;margin:0 auto;padding:32px 24px;line-height:1.65;color:#16233a}h1,h2{color:#0b1f3a}a{color:#0b1f3a;font-weight:bold}</style>
+</head>
+<body>
+<h1>MACCI — Myanmar AI Cultural Contribution Initiative</h1>
+<p>Creator and curator: <strong>Nang Htike Aung</strong> · ORCID <a href="https://orcid.org/0009-0006-4711-4533">0009-0006-4711-4533</a> · <a href="./">Creator profile</a></p>
+<p>MACCI is a legally reusable Myanmar cultural dataset for AI image, video and multimodal research: traditional clothing, thanaka, acheik textiles, Thingyan and other festivals, architecture and daily life, with bilingual Burmese–English captions and per-record source, creator and licence provenance. Third-party images remain under their original per-record licences (Public Domain, CC0, CC BY, CC BY-SA); there is no blanket licence over the collection.</p>
+
+<h2>Current release — v1.1</h2>
+<ul>
+<li><strong>Main dataset — 10,455 images:</strong> <a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset">nanghtikeaung/myanmar-ai-cultural-dataset</a></li>
+<li><strong>Zenodo v1.1 DOI:</strong> <a href="https://doi.org/10.5281/zenodo.25788222">10.5281/zenodo.25788222</a> (<a href="https://zenodo.org/records/25788222">Zenodo record 25788222</a>)</li>
+<li>Historical v1.0 DOI: <a href="https://doi.org/10.5281/zenodo.25744373">10.5281/zenodo.25744373</a> (<a href="https://zenodo.org/records/25744373">Zenodo record 25744373</a>) — superseded by v1.1, retained for citation history.</li>
+</ul>
+
+<h2>Published subsets (Hugging Face)</h2>
+<p>Subset counts overlap the main dataset and each other; do not sum them.</p>
+<ul>
+<li><a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing">Myanmar Traditional Clothing</a> — 508 images</li>
+<li><a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-thanaka">Myanmar Thanaka</a> — 25 images</li>
+<li><a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-acheik">Myanmar Acheik</a> — 10 images</li>
+<li><a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival">Myanmar Thingyan Water Festival</a> — 67 images</li>
+<li><a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-lacquerware">Myanmar Lacquerware</a> — 17 images</li>
+<li><a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-performing-arts">Myanmar Performing Arts</a> — 163 images</li>
+<li><a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-knowledge">Myanmar Traditional Knowledge</a> — 670 terms</li>
+<li><a href="https://huggingface.co/datasets/nanghtikeaung/myanmar-oral-traditions">Myanmar Oral Traditions</a> — 534 sentences (text only)</li>
+</ul>
+
+<h2>Documentation, infrastructure and research</h2>
+<ul>
+<li><a href="https://github.com/nanghtikeaung/MACCI-Myanmar-AI-Cultural-Contribution">MACCI on GitHub</a></li>
+<li><a href="https://github.com/nanghtikeaung/MACCI-Myanmar-AI-Cultural-Contribution/tree/main/infrastructure">Infrastructure</a> — audit, schema, knowledge graph, benchmark, static API, governance, release and maintenance</li>
+<li><a href="https://github.com/nanghtikeaung/MACCI-Myanmar-AI-Cultural-Contribution/tree/main/recognition">Recognition &amp; attribution</a> — researcher profile, citation policy, roadmaps (no partnership or endorsement is claimed)</li>
+<li><a href="https://github.com/nanghtikeaung/MACCI-Myanmar-AI-Cultural-Contribution/tree/main/ecosystem">Myanmar AI ecosystem map</a> — datasets, models, researchers, organisations and publications catalogued for context; listing is not endorsement or partnership</li>
+<li><a href="https://github.com/nanghtikeaung/MACCI-Myanmar-AI-Cultural-Contribution/tree/main/master_registry">Master registry</a> · <a href="https://github.com/nanghtikeaung/MACCI-Myanmar-AI-Cultural-Contribution/tree/main/audit">Audit</a></li>
+</ul>
+
+<h2>Static API (v1)</h2>
+<ul>
+<li><a href="api/v1/datasets.json">api/v1/datasets.json</a></li>
+<li><a href="api/v1/versions.json">api/v1/versions.json</a></li>
+<li><a href="api/v1/categories.json">api/v1/categories.json</a></li>
+<li><a href="api/v1/sources.json">api/v1/sources.json</a></li>
+<li><a href="api/v1/benchmark.json">api/v1/benchmark.json</a></li>
+<li><a href="api/v1/cultural-records.json">api/v1/cultural-records.json</a></li>
+<li><a href="api/v1/search.json">api/v1/search.json</a></li>
+</ul>
+
+<h2>Publications &amp; citation</h2>
+<p>Dataset paper (SSRN, under review — not presented as accepted/published): <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7885340">abstract 7885340</a>.</p>
+<p>Cite: Nang Htike Aung (2026). <em>Myanmar AI Cultural Contribution Initiative (MACCI) Dataset v1.1</em>. Zenodo. DOI <a href="https://doi.org/10.5281/zenodo.25788222">10.5281/zenodo.25788222</a>. ORCID 0009-0006-4711-4533. Also credit per-record image creators from the licence registry.</p>
+<footer>© Nang Htike Aung — MACCI creator and curator. No UNESCO, partnership, adoption or endorsement claim is made.</footer>
+</body>
+</html>

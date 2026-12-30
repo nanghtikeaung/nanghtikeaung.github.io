@@ -1,15 +1,25 @@
 {
   "creator": "Nang Htike Aung",
   "orcid": "0009-0006-4711-4533",
-  "doi": "10.5281/zenodo.25744373",
-  "version": "1.0.0",
+  "doi": "10.5281/zenodo.25788222",
+  "previous_doi": "10.5281/zenodo.25744373",
+  "version": "1.1",
   "generated": "2026-12-30",
   "releases": [
     {
-      "version": "1.0.0",
-      "zenodo_images": 9998,
-      "hf_images": 10455,
-      "note": "Zenodo v1.0 older; new version pending founder approval"
+      "version": "1.1",
+      "doi": "10.5281/zenodo.25788222",
+      "zenodo_record": "https://zenodo.org/records/25788222",
+      "images": 10455,
+      "status": "current"
+    },
+    {
+      "version": "1.0",
+      "doi": "10.5281/zenodo.25744373",
+      "zenodo_record": "https://zenodo.org/records/25744373",
+      "images": 9998,
+      "status": "historical",
+      "note": "Superseded by v1.1; retained for citation history."
     }
   ]
 }
