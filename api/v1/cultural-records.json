@@ -1,0 +1,105 @@
+{
+  "creator": "Nang Htike Aung",
+  "orcid": "0009-0006-4711-4533",
+  "doi": "10.5281/zenodo.25744373",
+  "version": "1.0.0",
+  "generated": "2026-12-30",
+  "records": [
+    {
+      "record_id": "MACCI-ACHEIK-000001",
+      "dataset_id": "MACCI-ACHEIK",
+      "title": {
+        "my": "အချိတ်",
+        "en": "Acheik Textile"
+      },
+      "category": "clothing_textiles",
+      "subcategory": "traditional_weaving",
+      "description": {
+        "my": "မြန်မာ့ရိုးရာ အချိတ်အထည်အကြောင်း",
+        "en": "Documentation of traditional Myanmar Acheik textile."
+      },
+      "region": "Myanmar",
+      "materials": [],
+      "techniques": [],
+      "patterns": [],
+      "colors": [],
+      "historical_context": "",
+      "media": [],
+      "source": {
+        "source_url": "",
+        "creator": "",
+        "license": ""
+      },
+      "rights": {
+        "view": "unknown",
+        "download": "unknown",
+        "store": "unknown",
+        "redistribute": "unknown",
+        "derivatives": "unknown",
+        "ai_training": "unknown",
+        "commercial_ai_training": "unknown"
+      },
+      "unesco_mapping": {
+        "framework": "intangible_cultural_heritage",
+        "status": "DOCUMENTED",
+        "official_reference": null
+      },
+      "cultural_review": {
+        "status": "PENDING_REVIEW",
+        "reviewer": null
+      },
+      "verification_status": "REVIEW_REQUIRED",
+      "tags": [
+        "Myanmar",
+        "Acheik"
+      ],
+      "version": "0.1.0",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "record_id": "MACCI-THANAKA-000001",
+      "dataset_id": "MACCI-THANAKA",
+      "title": {
+        "my": "သနပ်ခါး",
+        "en": "Thanaka"
+      },
+      "category": "beauty_personal",
+      "description": {
+        "my": "သနပ်ခါး",
+        "en": "Thanaka paste tradition."
+      },
+      "region": "Myanmar",
+      "media": [],
+      "source": {
+        "source_url": "",
+        "creator": "",
+        "license": ""
+      },
+      "rights": {
+        "view": "unknown",
+        "download": "unknown",
+        "store": "unknown",
+        "redistribute": "unknown",
+        "derivatives": "unknown",
+        "ai_training": "unknown",
+        "commercial_ai_training": "unknown"
+      },
+      "unesco_mapping": {
+        "framework": "intangible_cultural_heritage",
+        "status": "UNVERIFIED",
+        "official_reference": null
+      },
+      "cultural_review": {
+        "status": "PENDING_REVIEW",
+        "reviewer": null
+      },
+      "verification_status": "REVIEW_REQUIRED",
+      "tags": [
+        "Myanmar",
+        "Thanaka"
+      ],
+      "version": "0.1.0",
+      "last_updated": "2026-12-30"
+    }
+  ]
+}

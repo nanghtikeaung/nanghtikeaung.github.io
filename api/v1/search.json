@@ -1,0 +1,4699 @@
+{
+  "creator": "Nang Htike Aung",
+  "orcid": "0009-0006-4711-4533",
+  "doi": "10.5281/zenodo.25744373",
+  "version": "1.0.0",
+  "generated": "2026-12-30",
+  "terms": [
+    {
+      "id": "macci:term/0001",
+      "en": "longyi",
+      "my": "လုံချည်",
+      "transliteration": "longyi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0002",
+      "en": "htamein (women's longyi)",
+      "my": "ထဘီ",
+      "transliteration": "htamein",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0003",
+      "en": "paso (men's longyi)",
+      "my": "ပုဆိုး",
+      "transliteration": "paso",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0004",
+      "en": "shirt / blouse",
+      "my": "အင်္ကျီ",
+      "transliteration": "eingyi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0005",
+      "en": "taikpon jacket",
+      "my": "တိုက်ပုံအင်္ကျီ",
+      "transliteration": "taikpon eingyi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0006",
+      "en": "front-fastening blouse",
+      "my": "ရင်ဖုံးအင်္ကျီ",
+      "transliteration": "yinphone eingyi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0007",
+      "en": "side-fastening blouse",
+      "my": "ရင်စေ့အင်္ကျီ",
+      "transliteration": "yinse eingyi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0008",
+      "en": "gaung baung headwrap",
+      "my": "ခေါင်းပေါင်း",
+      "transliteration": "gaung baung",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0009",
+      "en": "shawl / scarf",
+      "my": "ပုဝါ",
+      "transliteration": "pawa",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0010",
+      "en": "acheik textile pattern",
+      "my": "အချိတ်",
+      "transliteration": "acheik",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0011",
+      "en": "lun acheik textile",
+      "my": "လွန်းချိတ်",
+      "transliteration": "lun acheik",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0012",
+      "en": "acheik htamein",
+      "my": "ချိတ်ထဘီ",
+      "transliteration": "acheik htamein",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0013",
+      "en": "silk fabric",
+      "my": "ပိုးထည်",
+      "transliteration": "po htay",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0014",
+      "en": "cotton fabric",
+      "my": "ချည်ထည်",
+      "transliteration": "chi htay",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0015",
+      "en": "velvet",
+      "my": "ကတ္တီပါ",
+      "transliteration": "kattipa",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0016",
+      "en": "lace fabric",
+      "my": "ဇာထည်",
+      "transliteration": "za htay",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0017",
+      "en": "ribbon",
+      "my": "ဖဲကြိုး",
+      "transliteration": "phe kyo",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0018",
+      "en": "shoes / footwear",
+      "my": "ဖိနပ်",
+      "transliteration": "phinat",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0019",
+      "en": "flip-flops",
+      "my": "ညှပ်ဖိနပ်",
+      "transliteration": "hnyat phinat",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0020",
+      "en": "velvet slippers",
+      "my": "ကတ္တီပါဖိနပ်",
+      "transliteration": "kattipa phinat",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0021",
+      "en": "socks",
+      "my": "ခြေအိတ်",
+      "transliteration": "chay ate",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0022",
+      "en": "hat / cap",
+      "my": "ဦးထုပ်",
+      "transliteration": "oo htote",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0023",
+      "en": "khamauk bamboo hat",
+      "my": "ခမောက်",
+      "transliteration": "khamauk",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0024",
+      "en": "umbrella",
+      "my": "ထီး",
+      "transliteration": "hti",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0025",
+      "en": "gloves",
+      "my": "လက်အိတ်",
+      "transliteration": "let ate",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0026",
+      "en": "belt",
+      "my": "ခါးပတ်",
+      "transliteration": "kha pat",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0027",
+      "en": "button",
+      "my": "ကြယ်သီး",
+      "transliteration": "kyay thee",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0028",
+      "en": "pocket",
+      "my": "အိတ်ကပ်",
+      "transliteration": "ate kat",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0029",
+      "en": "collar",
+      "my": "ကော်လာ",
+      "transliteration": "kaw la",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0030",
+      "en": "long sleeves",
+      "my": "လက်ရှည်",
+      "transliteration": "let shay",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0031",
+      "en": "short sleeves",
+      "my": "လက်တို",
+      "transliteration": "let to",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0032",
+      "en": "trousers",
+      "my": "ဘောင်းဘီ",
+      "transliteration": "baung bi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0033",
+      "en": "shorts",
+      "my": "ဘောင်းဘီတို",
+      "transliteration": "baung bi to",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0034",
+      "en": "skirt",
+      "my": "စကပ်",
+      "transliteration": "sa kat",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0035",
+      "en": "dress / gown",
+      "my": "ဂါဝန်",
+      "transliteration": "ga wun",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0036",
+      "en": "jacket / coat",
+      "my": "အပေါ်ဝတ်အင်္ကျီ",
+      "transliteration": "a paw wut eingyi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0037",
+      "en": "raincoat",
+      "my": "မိုးကာအင်္ကျီ",
+      "transliteration": "mo ka eingyi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0038",
+      "en": "sweater",
+      "my": "ဆွယ်တာ",
+      "transliteration": "sway ta",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0039",
+      "en": "T-shirt",
+      "my": "တီရှပ်",
+      "transliteration": "ti shat",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0040",
+      "en": "jeans",
+      "my": "ဂျင်းဘောင်းဘီ",
+      "transliteration": "jin baung bi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0041",
+      "en": "sportswear",
+      "my": "အားကစားဝတ်စုံ",
+      "transliteration": "a ka sar wut sone",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0042",
+      "en": "pyjamas",
+      "my": "အိပ်ဝတ်စုံ",
+      "transliteration": "ate wut sone",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0043",
+      "en": "swimsuit",
+      "my": "ရေကူးဝတ်စုံ",
+      "transliteration": "yay ku wut sone",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0044",
+      "en": "jewellery",
+      "my": "လက်ဝတ်ရတနာ",
+      "transliteration": "let wut ya da na",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0045",
+      "en": "earrings",
+      "my": "နားကပ်",
+      "transliteration": "na kat",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0046",
+      "en": "necklace",
+      "my": "ဆွဲကြိုး",
+      "transliteration": "swel kyo",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0047",
+      "en": "bracelet / bangle",
+      "my": "လက်ကောက်",
+      "transliteration": "let kauk",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0048",
+      "en": "ring",
+      "my": "လက်စွပ်",
+      "transliteration": "let swut",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0049",
+      "en": "anklet",
+      "my": "ခြေကျင်း",
+      "transliteration": "chay kyi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0050",
+      "en": "hairpin",
+      "my": "ဆံထိုး",
+      "transliteration": "san hto",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0051",
+      "en": "hair comb",
+      "my": "ဆံပင်ဘီး",
+      "transliteration": "san pin bee",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0052",
+      "en": "hair tie",
+      "my": "ခေါင်းစည်းကြိုး",
+      "transliteration": "gaung see kyo",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0053",
+      "en": "glasses",
+      "my": "မျက်မှန်",
+      "transliteration": "myet hman",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0054",
+      "en": "sunglasses",
+      "my": "နေကာမျက်မှန်",
+      "transliteration": "nay ka myet hman",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0055",
+      "en": "watch / clock",
+      "my": "နာရီ",
+      "transliteration": "na yi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0056",
+      "en": "shoulder bag",
+      "my": "လွယ်အိတ်",
+      "transliteration": "lwal ate",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0057",
+      "en": "handbag",
+      "my": "လက်ဆွဲအိတ်",
+      "transliteration": "let swal ate",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0058",
+      "en": "backpack",
+      "my": "ကျောပိုးအိတ်",
+      "transliteration": "kyaw po ate",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0059",
+      "en": "wallet / purse",
+      "my": "ပိုက်ဆံအိတ်",
+      "transliteration": "pite san ate",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0060",
+      "en": "gold thread",
+      "my": "ရွှေချည်",
+      "transliteration": "shwe chi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0061",
+      "en": "silver thread",
+      "my": "ငွေချည်",
+      "transliteration": "ngwe chi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0062",
+      "en": "embroidery",
+      "my": "ပန်းထိုး",
+      "transliteration": "pan hto",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0063",
+      "en": "weaving",
+      "my": "ယက်ကန်း",
+      "transliteration": "yet kan",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0064",
+      "en": "loom",
+      "my": "ရက်ကန်းစင်",
+      "transliteration": "yet kan sin",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0065",
+      "en": "yarn / thread",
+      "my": "ချည်မျှင်",
+      "transliteration": "chi hmyin",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0066",
+      "en": "needle",
+      "my": "အပ်",
+      "transliteration": "at",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0067",
+      "en": "sewing thread",
+      "my": "အပ်ချည်",
+      "transliteration": "at chi",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0068",
+      "en": "seam / stitching",
+      "my": "ချုပ်ရိုး",
+      "transliteration": "chote yo",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0069",
+      "en": "hem",
+      "my": "အနားသတ်",
+      "transliteration": "a nar that",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0070",
+      "en": "cloth / fabric",
+      "my": "ပိတ်စ",
+      "transliteration": "pate sa",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0071",
+      "en": "traditional outfit",
+      "my": "ရိုးရာဝတ်စုံ",
+      "transliteration": "yo yar wut sone",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0072",
+      "en": "wedding outfit",
+      "my": "မင်္ဂလာဝတ်စုံ",
+      "transliteration": "mingala wut sone",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0073",
+      "en": "school uniform",
+      "my": "ကျောင်းဝတ်စုံ",
+      "transliteration": "kyaung wut sone",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0074",
+      "en": "headband",
+      "my": "ခေါင်းစည်း",
+      "transliteration": "gaung see",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0075",
+      "en": "scarf / muffler",
+      "my": "မာဖလာ",
+      "transliteration": "ma pha lar",
+      "category": "clothing"
+    },
+    {
+      "id": "macci:term/0076",
+      "en": "cooked rice",
+      "my": "ထမင်း",
+      "transliteration": "hta min",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0077",
+      "en": "uncooked rice",
+      "my": "ဆန်",
+      "transliteration": "san",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0078",
+      "en": "glutinous rice",
+      "my": "ကောက်ညှင်း",
+      "transliteration": "kauk hnyin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0079",
+      "en": "fried rice",
+      "my": "ထမင်းကြော်",
+      "transliteration": "hta min kyaw",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0080",
+      "en": "rice salad",
+      "my": "ထမင်းသုပ်",
+      "transliteration": "hta min thote",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0081",
+      "en": "mohinga",
+      "my": "မုန့်ဟင်းခါး",
+      "transliteration": "mont hin khar",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0082",
+      "en": "coconut noodle soup",
+      "my": "အုန်းနို့ခေါက်ဆွဲ",
+      "transliteration": "ohn no khauk swe",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0083",
+      "en": "Shan noodles",
+      "my": "ရှမ်းခေါက်ဆွဲ",
+      "transliteration": "shan khauk swe",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0084",
+      "en": "noodles",
+      "my": "ခေါက်ဆွဲ",
+      "transliteration": "khauk swe",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0085",
+      "en": "noodle salad",
+      "my": "ခေါက်ဆွဲသုပ်",
+      "transliteration": "khauk swe thote",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0086",
+      "en": "nan gyi thoke",
+      "my": "နန်းကြီးသုပ်",
+      "transliteration": "nan gyi thote",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0087",
+      "en": "nan bya thoke",
+      "my": "နန်းပြားသုပ်",
+      "transliteration": "nan bya thote",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0088",
+      "en": "glass noodle soup",
+      "my": "ကြာဆံချက်",
+      "transliteration": "kya zan chet",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0089",
+      "en": "si chet noodles",
+      "my": "ဆီချက်",
+      "transliteration": "si chet",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0090",
+      "en": "dumpling / wonton",
+      "my": "ဖက်ထုပ်",
+      "transliteration": "phet htoke",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0091",
+      "en": "steamed bun",
+      "my": "ပေါက်စီ",
+      "transliteration": "pauk si",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0092",
+      "en": "fried dough stick",
+      "my": "အီကြာကွေး",
+      "transliteration": "ee kya kway",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0093",
+      "en": "paratha",
+      "my": "ပလာတာ",
+      "transliteration": "pa la tar",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0094",
+      "en": "flatbread",
+      "my": "နံပြား",
+      "transliteration": "nan bya",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0095",
+      "en": "htattaya layered flatbread",
+      "my": "ထပ်တရာ",
+      "transliteration": "htat ta yar",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0096",
+      "en": "mont lin maya",
+      "my": "မုန့်လင်မယား",
+      "transliteration": "mont lin ma yar",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0097",
+      "en": "mont phet htoke",
+      "my": "မုန့်ဖက်ထုပ်",
+      "transliteration": "mont phet htoke",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0098",
+      "en": "mont lone yay paw",
+      "my": "မုန့်လုံးရေပေါ်",
+      "transliteration": "mont lone yay paw",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0099",
+      "en": "shwe yin aye",
+      "my": "ရွှေရင်အေး",
+      "transliteration": "shwe yin aye",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0100",
+      "en": "falooda",
+      "my": "ဖာလူဒါ",
+      "transliteration": "pha lu dar",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0101",
+      "en": "agar jelly",
+      "my": "ကျောက်ကျော",
+      "transliteration": "kyauk kyaw",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0102",
+      "en": "sago",
+      "my": "သာကူ",
+      "transliteration": "thar ku",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0103",
+      "en": "palm sugar",
+      "my": "ထန်းလျက်",
+      "transliteration": "htan lyet",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0104",
+      "en": "sugar",
+      "my": "သကြား",
+      "transliteration": "tha kyar",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0105",
+      "en": "salt",
+      "my": "ဆား",
+      "transliteration": "sar",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0106",
+      "en": "chilli",
+      "my": "ငရုတ်သီး",
+      "transliteration": "nga yoke thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0107",
+      "en": "black pepper",
+      "my": "ငရုတ်ကောင်း",
+      "transliteration": "nga yoke kaung",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0108",
+      "en": "turmeric",
+      "my": "နနွင်း",
+      "transliteration": "na nwin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0109",
+      "en": "ginger",
+      "my": "ဂျင်း",
+      "transliteration": "gyin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0110",
+      "en": "garlic",
+      "my": "ကြက်သွန်ဖြူ",
+      "transliteration": "kyet thun phyu",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0111",
+      "en": "onion / shallot",
+      "my": "ကြက်သွန်နီ",
+      "transliteration": "kyet thun ni",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0112",
+      "en": "lemongrass",
+      "my": "စပါးလင်",
+      "transliteration": "sa par lin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0113",
+      "en": "mint",
+      "my": "ပူစီနံ",
+      "transliteration": "pu si nan",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0114",
+      "en": "coriander leaves",
+      "my": "နံနံပင်",
+      "transliteration": "nan nan pin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0115",
+      "en": "basil",
+      "my": "ပင်စိမ်း",
+      "transliteration": "pin sein",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0116",
+      "en": "tamarind",
+      "my": "မန်ကျည်းသီး",
+      "transliteration": "man kyi thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0117",
+      "en": "lime",
+      "my": "သံပရာသီး",
+      "transliteration": "than pa yar thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0118",
+      "en": "coconut",
+      "my": "အုန်းသီး",
+      "transliteration": "ohn thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0119",
+      "en": "coconut milk",
+      "my": "အုန်းနို့",
+      "transliteration": "ohn no",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0120",
+      "en": "peanut",
+      "my": "မြေပဲ",
+      "transliteration": "myay pe",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0121",
+      "en": "sesame",
+      "my": "နှမ်း",
+      "transliteration": "hnan",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0122",
+      "en": "ngapi fermented paste",
+      "my": "ငါးပိ",
+      "transliteration": "nga pi",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0123",
+      "en": "fish sauce",
+      "my": "ငါးငံပြာရည်",
+      "transliteration": "nga ngan bya yay",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0124",
+      "en": "soy sauce",
+      "my": "ပဲငံပြာရည်",
+      "transliteration": "pe ngan bya yay",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0125",
+      "en": "oil",
+      "my": "ဆီ",
+      "transliteration": "si",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0126",
+      "en": "peanut oil",
+      "my": "ပဲဆီ",
+      "transliteration": "pe si",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0127",
+      "en": "sesame oil",
+      "my": "နှမ်းဆီ",
+      "transliteration": "hnan si",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0128",
+      "en": "curry / dish",
+      "my": "ဟင်း",
+      "transliteration": "hin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0129",
+      "en": "chicken curry",
+      "my": "ကြက်သားဟင်း",
+      "transliteration": "kyet thar hin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0130",
+      "en": "pork curry",
+      "my": "ဝက်သားဟင်း",
+      "transliteration": "wet thar hin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0131",
+      "en": "beef curry",
+      "my": "အမဲသားဟင်း",
+      "transliteration": "a me thar hin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0132",
+      "en": "fish curry",
+      "my": "ငါးဟင်း",
+      "transliteration": "nga hin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0133",
+      "en": "prawn curry",
+      "my": "ပုစွန်ဟင်း",
+      "transliteration": "pa zun hin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0134",
+      "en": "soup",
+      "my": "ဟင်းချို",
+      "transliteration": "hin cho",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0135",
+      "en": "sour soup",
+      "my": "ချဉ်ရည်ဟင်း",
+      "transliteration": "chin yay hin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0136",
+      "en": "lentil / bean soup",
+      "my": "ပဲဟင်း",
+      "transliteration": "pe hin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0137",
+      "en": "thoke salad",
+      "my": "အသုပ်",
+      "transliteration": "a thote",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0138",
+      "en": "tea leaf salad",
+      "my": "လက်ဖက်သုပ်",
+      "transliteration": "let phet thote",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0139",
+      "en": "ginger salad",
+      "my": "ဂျင်းသုပ်",
+      "transliteration": "gyin thote",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0140",
+      "en": "tomato salad",
+      "my": "ခရမ်းချဉ်သီးသုပ်",
+      "transliteration": "kha yan chin thee thote",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0141",
+      "en": "mango salad",
+      "my": "သရက်သီးသုပ်",
+      "transliteration": "tha yet thee thote",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0142",
+      "en": "meal spread",
+      "my": "ထမင်းဝိုင်း",
+      "transliteration": "hta min wai",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0143",
+      "en": "milk tea",
+      "my": "လက်ဖက်ရည်",
+      "transliteration": "let phet yay",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0144",
+      "en": "plain hot tea",
+      "my": "ရေနွေးကြမ်း",
+      "transliteration": "yay nway kyan",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0145",
+      "en": "coffee",
+      "my": "ကော်ဖီ",
+      "transliteration": "kaw phi",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0146",
+      "en": "fruit",
+      "my": "သစ်သီး",
+      "transliteration": "thit thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0147",
+      "en": "mango",
+      "my": "သရက်သီး",
+      "transliteration": "tha yet thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0148",
+      "en": "banana",
+      "my": "ငှက်ပျောသီး",
+      "transliteration": "nghet pyaw thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0149",
+      "en": "pineapple",
+      "my": "နာနတ်သီး",
+      "transliteration": "nar nat thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0150",
+      "en": "papaya",
+      "my": "သင်္ဘောသီး",
+      "transliteration": "thin baw thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0151",
+      "en": "watermelon",
+      "my": "ဖရဲသီး",
+      "transliteration": "pha ye thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0152",
+      "en": "durian",
+      "my": "ဒူးရင်းသီး",
+      "transliteration": "du yin thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0153",
+      "en": "mangosteen",
+      "my": "မင်းကွတ်သီး",
+      "transliteration": "min kwut thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0154",
+      "en": "rambutan",
+      "my": "ကြက်မောက်သီး",
+      "transliteration": "kyet mauk thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0155",
+      "en": "orange",
+      "my": "လိမ္မော်သီး",
+      "transliteration": "lain maw thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0156",
+      "en": "grape",
+      "my": "စပျစ်သီး",
+      "transliteration": "sa pyit thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0157",
+      "en": "apple",
+      "my": "ပန်းသီး",
+      "transliteration": "pan thee",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0158",
+      "en": "coconut water",
+      "my": "အုန်းရည်",
+      "transliteration": "ohn yay",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0159",
+      "en": "snack / cake",
+      "my": "မုန့်",
+      "transliteration": "mont",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0160",
+      "en": "sticky rice parcel",
+      "my": "ကောက်ညှင်းထုပ်",
+      "transliteration": "kauk hnyin htoke",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0161",
+      "en": "oily rice",
+      "my": "ဆီထမင်း",
+      "transliteration": "si hta min",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0162",
+      "en": "coconut rice",
+      "my": "အုန်းထမင်း",
+      "transliteration": "ohn hta min",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0163",
+      "en": "butter rice",
+      "my": "ထောပတ်ထမင်း",
+      "transliteration": "htaw pat hta min",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0164",
+      "en": "danbauk biryani",
+      "my": "ဒံပေါက်",
+      "transliteration": "dan bauk",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0165",
+      "en": "fritters",
+      "my": "အကြော်",
+      "transliteration": "a kyaw",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0166",
+      "en": "bottle gourd fritter",
+      "my": "ဘူးသီးကြော်",
+      "transliteration": "bu thee kyaw",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0167",
+      "en": "onion fritter",
+      "my": "ကြက်သွန်ကြော်",
+      "transliteration": "kyet thun kyaw",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0168",
+      "en": "bean fritter",
+      "my": "ပဲကြော်",
+      "transliteration": "pe kyaw",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0169",
+      "en": "tofu / chickpea tofu",
+      "my": "တို့ဟူး",
+      "transliteration": "to hu",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0170",
+      "en": "warm tofu dish",
+      "my": "တို့ဟူးနွေး",
+      "transliteration": "to hu nway",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0171",
+      "en": "pickle",
+      "my": "အချဉ်",
+      "transliteration": "a chin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0172",
+      "en": "pickled mango",
+      "my": "သရက်ချဉ်",
+      "transliteration": "tha yet chin",
+      "category": "food"
+    },
+    {
+      "id": "macci:term/0173",
+      "en": "Thingyan",
+      "my": "သင်္ကြန်",
+      "transliteration": "thingyan",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0174",
+      "en": "New Year",
+      "my": "နှစ်သစ်ကူး",
+      "transliteration": "hnit thit ku",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0175",
+      "en": "Tagu month",
+      "my": "တန်ခူး",
+      "transliteration": "tagu",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0176",
+      "en": "Kason month",
+      "my": "ကဆုန်",
+      "transliteration": "kason",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0177",
+      "en": "Nayon month",
+      "my": "နယုန်",
+      "transliteration": "nayon",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0178",
+      "en": "Waso month",
+      "my": "ဝါဆို",
+      "transliteration": "waso",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0179",
+      "en": "Wagaung month",
+      "my": "ဝါခေါင်",
+      "transliteration": "wagaung",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0180",
+      "en": "Tawthalin month",
+      "my": "တော်သလင်း",
+      "transliteration": "tawthalin",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0181",
+      "en": "Thadingyut month",
+      "my": "သီတင်းကျွတ်",
+      "transliteration": "thadingyut",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0182",
+      "en": "Tazaungmon month",
+      "my": "တန်ဆောင်မုန်း",
+      "transliteration": "tazaungmon",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0183",
+      "en": "Natdaw month",
+      "my": "နတ်တော်",
+      "transliteration": "natdaw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0184",
+      "en": "Pyatho month",
+      "my": "ပြာသို",
+      "transliteration": "pyatho",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0185",
+      "en": "Tabodwe month",
+      "my": "တပို့တွဲ",
+      "transliteration": "tabodwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0186",
+      "en": "Tabaung month",
+      "my": "တပေါင်း",
+      "transliteration": "tabaung",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0187",
+      "en": "full moon day",
+      "my": "လပြည့်နေ့",
+      "transliteration": "la pyae nay",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0188",
+      "en": "waxing moon",
+      "my": "လဆန်း",
+      "transliteration": "la san",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0189",
+      "en": "waning moon",
+      "my": "လဆုတ်",
+      "transliteration": "la sote",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0190",
+      "en": "new moon",
+      "my": "လကွယ်",
+      "transliteration": "la kwal",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0191",
+      "en": "festival",
+      "my": "ပွဲတော်",
+      "transliteration": "pwe taw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0192",
+      "en": "traditional festival",
+      "my": "ရိုးရာပွဲတော်",
+      "transliteration": "yo yar pwe taw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0193",
+      "en": "water festival activities",
+      "my": "ရေကစားပွဲ",
+      "transliteration": "yay ka sar pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0194",
+      "en": "water splashing",
+      "my": "ရေပက်ခြင်း",
+      "transliteration": "yay pat chin",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0195",
+      "en": "festival pavilion",
+      "my": "မဏ္ဍပ်",
+      "transliteration": "man dat",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0196",
+      "en": "ata pot",
+      "my": "အတာအိုး",
+      "transliteration": "a tar oh",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0197",
+      "en": "padauk flower",
+      "my": "ပိတောက်ပန်း",
+      "transliteration": "pi tauk pan",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0198",
+      "en": "festival of lights",
+      "my": "မီးထွန်းပွဲ",
+      "transliteration": "mee htun pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0199",
+      "en": "hot-air balloon",
+      "my": "မီးပုံးပျံ",
+      "transliteration": "mee pone pyan",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0200",
+      "en": "Tazaungdaing festival",
+      "my": "တန်ဆောင်တိုင်ပွဲ",
+      "transliteration": "tazaungdaing pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0201",
+      "en": "lantern",
+      "my": "မီးပုံး",
+      "transliteration": "mee pone",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0202",
+      "en": "oil lamp cup",
+      "my": "ဆီမီးခွက်",
+      "transliteration": "si mee khwet",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0203",
+      "en": "candle",
+      "my": "ဖယောင်းတိုင်",
+      "transliteration": "pha yaung tai",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0204",
+      "en": "fireworks",
+      "my": "မီးရှူးမီးပန်း",
+      "transliteration": "mee shoo mee pan",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0205",
+      "en": "boat race",
+      "my": "လှေပြိုင်ပွဲ",
+      "transliteration": "hlay pyai pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0206",
+      "en": "rowing race",
+      "my": "လှေလှော်ပြိုင်ပွဲ",
+      "transliteration": "hlay hlaw pyai pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0207",
+      "en": "new rice eating festival",
+      "my": "ကောက်သစ်စားပွဲ",
+      "transliteration": "kauk thit sar pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0208",
+      "en": "harvest festival",
+      "my": "ကောက်ရိတ်ပွဲ",
+      "transliteration": "kauk yate pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0209",
+      "en": "htamane festival",
+      "my": "ထမနဲပွဲ",
+      "transliteration": "hta ma ne pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0210",
+      "en": "htamane",
+      "my": "ထမနဲ",
+      "transliteration": "hta ma ne",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0211",
+      "en": "wedding celebration",
+      "my": "မင်္ဂလာပွဲ",
+      "transliteration": "mingala pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0212",
+      "en": "birthday party",
+      "my": "မွေးနေ့ပွဲ",
+      "transliteration": "mway nay pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0213",
+      "en": "housewarming",
+      "my": "အိမ်တက်ပွဲ",
+      "transliteration": "ain tet pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0214",
+      "en": "shop opening",
+      "my": "ဆိုင်ဖွင့်ပွဲ",
+      "transliteration": "sai phwint pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0215",
+      "en": "school festival",
+      "my": "ကျောင်းပွဲတော်",
+      "transliteration": "kyaung pwe taw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0216",
+      "en": "sports festival",
+      "my": "အားကစားပွဲတော်",
+      "transliteration": "a ka sar pwe taw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0217",
+      "en": "film festival",
+      "my": "ရုပ်ရှင်ပွဲတော်",
+      "transliteration": "yoke shin pwe taw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0218",
+      "en": "literary festival",
+      "my": "စာပေပွဲတော်",
+      "transliteration": "sar pay pwe taw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0219",
+      "en": "flower festival",
+      "my": "ပန်းပွဲတော်",
+      "transliteration": "pan pwe taw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0220",
+      "en": "fruit festival",
+      "my": "သစ်သီးပွဲတော်",
+      "transliteration": "thit thee pwe taw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0221",
+      "en": "market fair",
+      "my": "ဈေးပွဲတော်",
+      "transliteration": "zay pwe taw",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0222",
+      "en": "festival market",
+      "my": "ပွဲဈေး",
+      "transliteration": "pwe zay",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0223",
+      "en": "zat theatre performance",
+      "my": "ဇာတ်ပွဲ",
+      "transliteration": "zat pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0224",
+      "en": "puppet show",
+      "my": "ရုပ်သေးပွဲ",
+      "transliteration": "yoke thay pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0225",
+      "en": "anyeint performance",
+      "my": "အငြိမ့်ပွဲ",
+      "transliteration": "a nyeint pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0226",
+      "en": "elephant dance festival",
+      "my": "ဆင်အကပွဲ",
+      "transliteration": "sin a ka pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0227",
+      "en": "festival day",
+      "my": "ပွဲတော်ရက်",
+      "transliteration": "pwe taw yet",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0228",
+      "en": "holiday",
+      "my": "အလုပ်ပိတ်ရက်",
+      "transliteration": "a lote pate yet",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0229",
+      "en": "public holiday",
+      "my": "အများပြည်သူအလုပ်ပိတ်ရက်",
+      "transliteration": "a myar pyi thu a lote pate yet",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0230",
+      "en": "school holiday",
+      "my": "ကျောင်းပိတ်ရက်",
+      "transliteration": "kyaung pate yet",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0231",
+      "en": "anniversary celebration",
+      "my": "နှစ်ပတ်လည်ပွဲ",
+      "transliteration": "hnit pat lai pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0232",
+      "en": "graduation ceremony",
+      "my": "ဘွဲ့နှင်းသဘင်",
+      "transliteration": "bwai hnin tha bin",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0233",
+      "en": "award ceremony",
+      "my": "ဆုပေးပွဲ",
+      "transliteration": "su pay pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0234",
+      "en": "opening ceremony",
+      "my": "ဖွင့်ပွဲ",
+      "transliteration": "phwint pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0235",
+      "en": "closing ceremony",
+      "my": "ပိတ်ပွဲ",
+      "transliteration": "pate pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0236",
+      "en": "ceremony",
+      "my": "အခမ်းအနား",
+      "transliteration": "a khan a nar",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0237",
+      "en": "reception",
+      "my": "ဧည့်ခံပွဲ",
+      "transliteration": "ae khan pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0238",
+      "en": "dinner party",
+      "my": "ညစာစားပွဲ",
+      "transliteration": "nya sar sar pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0239",
+      "en": "celebration / festivities",
+      "my": "ပျော်ပွဲရွှင်ပွဲ",
+      "transliteration": "pyaw pwe shwin pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0240",
+      "en": "dance show",
+      "my": "ကပွဲ",
+      "transliteration": "ka pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0241",
+      "en": "singing show",
+      "my": "သီချင်းဆိုပွဲ",
+      "transliteration": "thi chin so pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0242",
+      "en": "football match",
+      "my": "ဘောလုံးပွဲ",
+      "transliteration": "baw lone pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0243",
+      "en": "lethwei match",
+      "my": "လက်ဝှေ့ပွဲ",
+      "transliteration": "let hway pwe",
+      "category": "festival"
+    },
+    {
+      "id": "macci:term/0244",
+      "en": "stupa / pagoda",
+      "my": "စေတီ",
+      "transliteration": "say ti",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0245",
+      "en": "temple",
+      "my": "ပုထိုး",
+      "transliteration": "pa hto",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0246",
+      "en": "cave temple",
+      "my": "ဂူဘုရား",
+      "transliteration": "gu pha yar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0247",
+      "en": "monastery",
+      "my": "ဘုန်းကြီးကျောင်း",
+      "transliteration": "phone gyi kyaung",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0248",
+      "en": "rest house / pavilion",
+      "my": "ဇရပ်",
+      "transliteration": "za yat",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0249",
+      "en": "pavilion / hall",
+      "my": "တန်ဆောင်း",
+      "transliteration": "tan saung",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0250",
+      "en": "entrance gateway",
+      "my": "မုခ်ဦး",
+      "transliteration": "moke oo",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0251",
+      "en": "enclosure wall",
+      "my": "တံတိုင်း",
+      "transliteration": "tan tai",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0252",
+      "en": "brick wall",
+      "my": "အုတ်တံတိုင်း",
+      "transliteration": "ote tan tai",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0253",
+      "en": "moat",
+      "my": "ကျုံးမြောင်း",
+      "transliteration": "kyone myaung",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0254",
+      "en": "city wall",
+      "my": "မြို့ရိုး",
+      "transliteration": "myo yo",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0255",
+      "en": "palace",
+      "my": "နန်းတော်",
+      "transliteration": "nan taw",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0256",
+      "en": "throne",
+      "my": "ပလ္လင်",
+      "transliteration": "pa lin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0257",
+      "en": "brick house / building",
+      "my": "တိုက်အိမ်",
+      "transliteration": "tite ain",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0258",
+      "en": "wooden house",
+      "my": "သစ်သားအိမ်",
+      "transliteration": "thit thar ain",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0259",
+      "en": "bamboo house",
+      "my": "ဝါးအိမ်",
+      "transliteration": "war ain",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0260",
+      "en": "hut",
+      "my": "တဲအိမ်",
+      "transliteration": "te ain",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0261",
+      "en": "stilt house",
+      "my": "ခြေတံရှည်အိမ်",
+      "transliteration": "chay tan shay ain",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0262",
+      "en": "roof",
+      "my": "ခေါင်မိုး",
+      "transliteration": "khaung mo",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0263",
+      "en": "corrugated iron roof",
+      "my": "သွပ်မိုး",
+      "transliteration": "thut mo",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0264",
+      "en": "thatch roof",
+      "my": "သက်ကယ်မိုး",
+      "transliteration": "thet ke mo",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0265",
+      "en": "tile roof",
+      "my": "အုတ်ကြွပ်မိုး",
+      "transliteration": "ote kyut mo",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0266",
+      "en": "woven wall panel",
+      "my": "ထရံ",
+      "transliteration": "hta yan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0267",
+      "en": "floor",
+      "my": "ကြမ်းခင်း",
+      "transliteration": "kyan khin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0268",
+      "en": "wooden floor",
+      "my": "သစ်သားကြမ်းခင်း",
+      "transliteration": "thit thar kyan khin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0269",
+      "en": "staircase",
+      "my": "လှေကား",
+      "transliteration": "hlay kar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0270",
+      "en": "step",
+      "my": "လှေကားထစ်",
+      "transliteration": "hlay kar htit",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0271",
+      "en": "door",
+      "my": "တံခါး",
+      "transliteration": "ta khar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0272",
+      "en": "window",
+      "my": "ပြတင်းပေါက်",
+      "transliteration": "pya tin pauk",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0273",
+      "en": "balcony / veranda",
+      "my": "ဝရန်တာ",
+      "transliteration": "wa yan tar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0274",
+      "en": "compound / yard",
+      "my": "ဝင်းခြံ",
+      "transliteration": "win chan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0275",
+      "en": "fence",
+      "my": "ခြံစည်းရိုး",
+      "transliteration": "chan see yo",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0276",
+      "en": "bridge",
+      "my": "တံတား",
+      "transliteration": "ta tar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0277",
+      "en": "wooden bridge",
+      "my": "သစ်သားတံတား",
+      "transliteration": "thit thar ta tar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0278",
+      "en": "stone bridge",
+      "my": "ကျောက်တံတား",
+      "transliteration": "kyauk ta tar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0279",
+      "en": "suspension bridge",
+      "my": "ကြိုးတံတား",
+      "transliteration": "kyo ta tar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0280",
+      "en": "road / street",
+      "my": "လမ်း",
+      "transliteration": "lan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0281",
+      "en": "alley",
+      "my": "လမ်းကြား",
+      "transliteration": "lan kyar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0282",
+      "en": "market",
+      "my": "ဈေး",
+      "transliteration": "zay",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0283",
+      "en": "market hall",
+      "my": "ဈေးရုံ",
+      "transliteration": "zay yone",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0284",
+      "en": "shop",
+      "my": "ဆိုင်",
+      "transliteration": "sai",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0285",
+      "en": "shop unit",
+      "my": "ဆိုင်ခန်း",
+      "transliteration": "sai khan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0286",
+      "en": "hospital",
+      "my": "ဆေးရုံ",
+      "transliteration": "say yone",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0287",
+      "en": "office building",
+      "my": "ရုံးအဆောက်အအုံ",
+      "transliteration": "yone a sauk a own",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0288",
+      "en": "hotel",
+      "my": "ဟိုတယ်",
+      "transliteration": "ho te",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0289",
+      "en": "railway station",
+      "my": "ဘူတာရုံ",
+      "transliteration": "bu tar yone",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0290",
+      "en": "airport",
+      "my": "လေဆိပ်",
+      "transliteration": "lay sait",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0291",
+      "en": "port / harbour",
+      "my": "ဆိပ်ကမ်း",
+      "transliteration": "sait kan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0292",
+      "en": "lighthouse",
+      "my": "မီးပြတိုက်",
+      "transliteration": "mee pya tite",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0293",
+      "en": "watchtower",
+      "my": "မျှော်စင်",
+      "transliteration": "myaw sin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0294",
+      "en": "clock tower",
+      "my": "နာရီစင်",
+      "transliteration": "na yi sin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0295",
+      "en": "lake / pond",
+      "my": "ရေကန်",
+      "transliteration": "yay kan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0296",
+      "en": "well",
+      "my": "ရေတွင်း",
+      "transliteration": "yay twin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0297",
+      "en": "reservoir",
+      "my": "ရေလှောင်ကန်",
+      "transliteration": "yay hlaung kan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0298",
+      "en": "irrigation canal",
+      "my": "ဆည်မြောင်း",
+      "transliteration": "se myaung",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0299",
+      "en": "stream / creek",
+      "my": "ချောင်း",
+      "transliteration": "chaung",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0300",
+      "en": "river",
+      "my": "မြစ်",
+      "transliteration": "myit",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0301",
+      "en": "lake (inland water)",
+      "my": "အင်း",
+      "transliteration": "in",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0302",
+      "en": "island",
+      "my": "ကျွန်း",
+      "transliteration": "kyun",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0303",
+      "en": "beach",
+      "my": "ကမ်းခြေ",
+      "transliteration": "kan chay",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0304",
+      "en": "mountain",
+      "my": "တောင်",
+      "transliteration": "taung",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0305",
+      "en": "hill",
+      "my": "ကုန်း",
+      "transliteration": "kone",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0306",
+      "en": "plain",
+      "my": "လွင်ပြင်",
+      "transliteration": "lwin pyin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0307",
+      "en": "valley",
+      "my": "ချိုင့်ဝှမ်း",
+      "transliteration": "chaint hwan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0308",
+      "en": "cave",
+      "my": "လှိုဏ်ဂူ",
+      "transliteration": "hlai gu",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0309",
+      "en": "park / garden",
+      "my": "ပန်းခြံ",
+      "transliteration": "pan chan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0310",
+      "en": "garden",
+      "my": "ဥယျာဉ်",
+      "transliteration": "u yin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0311",
+      "en": "forest",
+      "my": "သစ်တော",
+      "transliteration": "thit taw",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0312",
+      "en": "paddy field",
+      "my": "လယ်ကွင်း",
+      "transliteration": "le kwin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0313",
+      "en": "dry field / farm plot",
+      "my": "ယာခင်း",
+      "transliteration": "yar khin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0314",
+      "en": "kitchen",
+      "my": "မီးဖိုချောင်",
+      "transliteration": "mee pho chaung",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0315",
+      "en": "bedroom",
+      "my": "အိပ်ခန်း",
+      "transliteration": "ate khan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0316",
+      "en": "living room",
+      "my": "ဧည့်ခန်း",
+      "transliteration": "ae khan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0317",
+      "en": "bathroom",
+      "my": "ရေချိုးခန်း",
+      "transliteration": "yay cho khan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0318",
+      "en": "toilet",
+      "my": "အိမ်သာ",
+      "transliteration": "ain thar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0319",
+      "en": "dining room",
+      "my": "ထမင်းစားခန်း",
+      "transliteration": "hta min sar khan",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0320",
+      "en": "warehouse",
+      "my": "ဂိုဒေါင်",
+      "transliteration": "go daung",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0321",
+      "en": "pillar / column",
+      "my": "တိုင်လုံး",
+      "transliteration": "tai lone",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0322",
+      "en": "dome",
+      "my": "အမိုးခုံး",
+      "transliteration": "a mo khone",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0323",
+      "en": "hti umbrella finial",
+      "my": "ထီးတော်",
+      "transliteration": "hti taw",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0324",
+      "en": "bell",
+      "my": "ခေါင်းလောင်း",
+      "transliteration": "khaung laung",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0325",
+      "en": "chinthe lion statue",
+      "my": "ခြင်္သေ့",
+      "transliteration": "chin thay",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0326",
+      "en": "naga serpent",
+      "my": "နဂါး",
+      "transliteration": "na gar",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0327",
+      "en": "sculpture / carving",
+      "my": "ပန်းပု",
+      "transliteration": "pan pu",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0328",
+      "en": "wood carving",
+      "my": "သစ်သားပန်းပု",
+      "transliteration": "thit thar pan pu",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0329",
+      "en": "stone carving",
+      "my": "ကျောက်ပန်းပု",
+      "transliteration": "kyauk pan pu",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0330",
+      "en": "glass mosaic gilding",
+      "my": "မှန်စီရွှေချ",
+      "transliteration": "hman si shwe cha",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0331",
+      "en": "gilding",
+      "my": "ရွှေချခြင်း",
+      "transliteration": "shwe cha chin",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0332",
+      "en": "mural / wall painting",
+      "my": "နံရံပန်းချီ",
+      "transliteration": "nan yan pan chi",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0333",
+      "en": "teak wood",
+      "my": "ကျွန်းသစ်",
+      "transliteration": "kyun thit",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0334",
+      "en": "padauk wood",
+      "my": "ပိတောက်သစ်",
+      "transliteration": "pi tauk thit",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0335",
+      "en": "bamboo",
+      "my": "ဝါး",
+      "transliteration": "war",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0336",
+      "en": "rattan",
+      "my": "ကြိမ်",
+      "transliteration": "kyain",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0337",
+      "en": "brick",
+      "my": "အုတ်",
+      "transliteration": "ote",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0338",
+      "en": "stone",
+      "my": "ကျောက်",
+      "transliteration": "kyauk",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0339",
+      "en": "sand",
+      "my": "သဲ",
+      "transliteration": "the",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0340",
+      "en": "cement",
+      "my": "ဘိလပ်မြေ",
+      "transliteration": "bi lat myay",
+      "category": "architecture"
+    },
+    {
+      "id": "macci:term/0341",
+      "en": "home / house",
+      "my": "အိမ်",
+      "transliteration": "ain",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0342",
+      "en": "family",
+      "my": "မိသားစု",
+      "transliteration": "mi thar su",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0343",
+      "en": "parents",
+      "my": "မိဘ",
+      "transliteration": "mi ba",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0344",
+      "en": "father",
+      "my": "အဖေ",
+      "transliteration": "a phay",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0345",
+      "en": "mother",
+      "my": "အမေ",
+      "transliteration": "a may",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0346",
+      "en": "son",
+      "my": "သား",
+      "transliteration": "thar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0347",
+      "en": "daughter",
+      "my": "သမီး",
+      "transliteration": "tha mee",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0348",
+      "en": "elder brother",
+      "my": "အစ်ကို",
+      "transliteration": "a ko",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0349",
+      "en": "elder sister",
+      "my": "အစ်မ",
+      "transliteration": "a ma",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0350",
+      "en": "younger brother",
+      "my": "ညီ",
+      "transliteration": "nyi",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0351",
+      "en": "younger sister",
+      "my": "ညီမ",
+      "transliteration": "nyi ma",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0352",
+      "en": "younger brother (female speaker)",
+      "my": "မောင်",
+      "transliteration": "maung",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0353",
+      "en": "uncle",
+      "my": "ဦးလေး",
+      "transliteration": "oo lay",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0354",
+      "en": "aunt",
+      "my": "အဒေါ်",
+      "transliteration": "a daw",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0355",
+      "en": "grandfather",
+      "my": "အဘိုး",
+      "transliteration": "a bo",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0356",
+      "en": "grandmother",
+      "my": "အဘွား",
+      "transliteration": "a bwar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0357",
+      "en": "friend",
+      "my": "သူငယ်ချင်း",
+      "transliteration": "thu ngal chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0358",
+      "en": "neighbour",
+      "my": "အိမ်နီးချင်း",
+      "transliteration": "ain nee chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0359",
+      "en": "teacher (male / respectful)",
+      "my": "ဆရာ",
+      "transliteration": "sa yar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0360",
+      "en": "teacher (female)",
+      "my": "ဆရာမ",
+      "transliteration": "sa yar ma",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0361",
+      "en": "student (male)",
+      "my": "ကျောင်းသား",
+      "transliteration": "kyaung thar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0362",
+      "en": "student (female)",
+      "my": "ကျောင်းသူ",
+      "transliteration": "kyaung thu",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0363",
+      "en": "book",
+      "my": "စာအုပ်",
+      "transliteration": "sar ote",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0364",
+      "en": "notebook",
+      "my": "ဗလာစာအုပ်",
+      "transliteration": "ba lar sar ote",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0365",
+      "en": "pencil",
+      "my": "ခဲတံ",
+      "transliteration": "khe tan",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0366",
+      "en": "ballpoint pen",
+      "my": "ဘောပင်",
+      "transliteration": "baw pin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0367",
+      "en": "fountain pen",
+      "my": "ဖောင်တိန်",
+      "transliteration": "phaung tein",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0368",
+      "en": "ruler",
+      "my": "ပေတံ",
+      "transliteration": "pay tan",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0369",
+      "en": "eraser",
+      "my": "ခဲဖျက်",
+      "transliteration": "khe phyet",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0370",
+      "en": "classroom",
+      "my": "စာသင်ခန်း",
+      "transliteration": "sar thin khan",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0371",
+      "en": "blackboard",
+      "my": "သင်ပုန်း",
+      "transliteration": "thin pone",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0372",
+      "en": "chalk",
+      "my": "မြေဖြူခဲ",
+      "transliteration": "myay phyu khe",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0373",
+      "en": "table / desk",
+      "my": "စားပွဲ",
+      "transliteration": "sar pwe",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0374",
+      "en": "chair",
+      "my": "ကုလားထိုင်",
+      "transliteration": "ku lar htai",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0375",
+      "en": "bench",
+      "my": "ခုံတန်းရှည်",
+      "transliteration": "khone tan shay",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0376",
+      "en": "bed",
+      "my": "ကုတင်",
+      "transliteration": "ku tin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0377",
+      "en": "mattress",
+      "my": "မွေ့ရာ",
+      "transliteration": "mway yar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0378",
+      "en": "pillow",
+      "my": "ခေါင်းအုံး",
+      "transliteration": "khaung own",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0379",
+      "en": "blanket",
+      "my": "စောင်",
+      "transliteration": "saung",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0380",
+      "en": "mosquito net",
+      "my": "ခြင်ထောင်",
+      "transliteration": "chin htaung",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0381",
+      "en": "mat",
+      "my": "ဖျာ",
+      "transliteration": "phyar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0382",
+      "en": "hand fan",
+      "my": "ယပ်တောင်",
+      "transliteration": "yat taung",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0383",
+      "en": "electric fan",
+      "my": "လျှပ်စစ်ပန်ကာ",
+      "transliteration": "hlyat sit pan kar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0384",
+      "en": "lamp",
+      "my": "မီးအိမ်",
+      "transliteration": "mee ain",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0385",
+      "en": "lighter / matches",
+      "my": "မီးခြစ်",
+      "transliteration": "mee chit",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0386",
+      "en": "torch / flashlight",
+      "my": "ဓာတ်မီး",
+      "transliteration": "dat mee",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0387",
+      "en": "water cup",
+      "my": "ရေခွက်",
+      "transliteration": "yay khwet",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0388",
+      "en": "cup / bowl",
+      "my": "ခွက်",
+      "transliteration": "khwet",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0389",
+      "en": "plate / dish",
+      "my": "ပန်းကန်",
+      "transliteration": "pan kan",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0390",
+      "en": "bowl",
+      "my": "ပန်းကန်လုံး",
+      "transliteration": "pan kan lone",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0391",
+      "en": "spoon",
+      "my": "ဇွန်း",
+      "transliteration": "zun",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0392",
+      "en": "fork",
+      "my": "ခက်ရင်း",
+      "transliteration": "khet yin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0393",
+      "en": "chopsticks",
+      "my": "တူ",
+      "transliteration": "tu",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0394",
+      "en": "knife",
+      "my": "ဓား",
+      "transliteration": "dar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0395",
+      "en": "scissors",
+      "my": "ကတ်ကြေး",
+      "transliteration": "kat kye",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0396",
+      "en": "pot",
+      "my": "အိုး",
+      "transliteration": "oh",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0397",
+      "en": "wok / pan",
+      "my": "ဒယ်အိုး",
+      "transliteration": "de oh",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0398",
+      "en": "kettle",
+      "my": "ရေနွေးအိုး",
+      "transliteration": "yay nway oh",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0399",
+      "en": "rice pot",
+      "my": "ထမင်းအိုး",
+      "transliteration": "hta min oh",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0400",
+      "en": "steamer / rice cooker",
+      "my": "ပေါင်းအိုး",
+      "transliteration": "paung oh",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0401",
+      "en": "stove",
+      "my": "မီးဖို",
+      "transliteration": "mee pho",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0402",
+      "en": "wood stove",
+      "my": "ထင်းမီးဖို",
+      "transliteration": "htin mee pho",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0403",
+      "en": "gas stove",
+      "my": "ဓာတ်ငွေ့မီးဖို",
+      "transliteration": "dat ngwe mee pho",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0404",
+      "en": "refrigerator",
+      "my": "ရေခဲသေတ္တာ",
+      "transliteration": "yay khe thayt tar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0405",
+      "en": "washing machine",
+      "my": "အဝတ်လျှော်စက်",
+      "transliteration": "a wut shaw set",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0406",
+      "en": "television",
+      "my": "တီဗီ",
+      "transliteration": "ti bi",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0407",
+      "en": "radio",
+      "my": "ရေဒီယို",
+      "transliteration": "ray di yo",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0408",
+      "en": "phone",
+      "my": "ဖုန်း",
+      "transliteration": "phone",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0409",
+      "en": "mobile phone",
+      "my": "လက်ကိုင်ဖုန်း",
+      "transliteration": "let kai phone",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0410",
+      "en": "computer",
+      "my": "ကွန်ပျူတာ",
+      "transliteration": "kun pyu tar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0411",
+      "en": "laptop",
+      "my": "လက်ပ်တော့",
+      "transliteration": "let taw",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0412",
+      "en": "internet",
+      "my": "အင်တာနက်",
+      "transliteration": "in tar net",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0413",
+      "en": "electricity",
+      "my": "လျှပ်စစ်မီး",
+      "transliteration": "hlyat sit mee",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0414",
+      "en": "water",
+      "my": "ရေ",
+      "transliteration": "yay",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0415",
+      "en": "drinking water",
+      "my": "သောက်ရေ",
+      "transliteration": "thauk yay",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0416",
+      "en": "purified water",
+      "my": "ရေသန့်",
+      "transliteration": "yay thant",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0417",
+      "en": "soap",
+      "my": "ဆပ်ပြာ",
+      "transliteration": "sat pyar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0418",
+      "en": "toothbrush",
+      "my": "သွားတိုက်တံ",
+      "transliteration": "thwar tite tan",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0419",
+      "en": "toothpaste",
+      "my": "သွားတိုက်ဆေး",
+      "transliteration": "thwar tite say",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0420",
+      "en": "face towel",
+      "my": "မျက်နှာသုတ်ပဝါ",
+      "transliteration": "myet hnar thote pa war",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0421",
+      "en": "shampoo",
+      "my": "ခေါင်းလျှော်ရည်",
+      "transliteration": "khaung shaw yay",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0422",
+      "en": "thanaka",
+      "my": "သနပ်ခါး",
+      "transliteration": "tha nat khar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0423",
+      "en": "thanaka log",
+      "my": "သနပ်ခါးတုံး",
+      "transliteration": "tha nat khar tone",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0424",
+      "en": "thanaka grinding stone",
+      "my": "သနပ်ခါးကျောက်ပြင်",
+      "transliteration": "tha nat khar kyauk pyin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0425",
+      "en": "mirror",
+      "my": "မှန်",
+      "transliteration": "hman",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0426",
+      "en": "shopping",
+      "my": "ဈေးဝယ်ခြင်း",
+      "transliteration": "zay we chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0427",
+      "en": "vendor",
+      "my": "ဈေးသည်",
+      "transliteration": "zay the",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0428",
+      "en": "money",
+      "my": "ပိုက်ဆံ",
+      "transliteration": "pite san",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0429",
+      "en": "kyat",
+      "my": "ကျပ်",
+      "transliteration": "kyat",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0430",
+      "en": "cash",
+      "my": "ငွေသား",
+      "transliteration": "ngwe thar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0431",
+      "en": "price",
+      "my": "ဈေးနှုန်း",
+      "transliteration": "zay hnone",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0432",
+      "en": "small change",
+      "my": "အကြွေ",
+      "transliteration": "a kway",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0433",
+      "en": "ticket",
+      "my": "လက်မှတ်",
+      "transliteration": "let hmat",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0434",
+      "en": "bus stop",
+      "my": "ကားမှတ်တိုင်",
+      "transliteration": "kar hmat tai",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0435",
+      "en": "bus",
+      "my": "ဘတ်စ်ကား",
+      "transliteration": "bat sa kar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0436",
+      "en": "car",
+      "my": "ကား",
+      "transliteration": "kar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0437",
+      "en": "motorcycle",
+      "my": "ဆိုင်ကယ်",
+      "transliteration": "sai ke",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0438",
+      "en": "bicycle",
+      "my": "စက်ဘီး",
+      "transliteration": "set bee",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0439",
+      "en": "trishaw",
+      "my": "ဆိုက်ကား",
+      "transliteration": "sai kar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0440",
+      "en": "three-wheeler",
+      "my": "သုံးဘီး",
+      "transliteration": "thone bee",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0441",
+      "en": "train",
+      "my": "ရထား",
+      "transliteration": "ya htar",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0442",
+      "en": "boat",
+      "my": "လှေ",
+      "transliteration": "hlay",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0443",
+      "en": "ship / large boat",
+      "my": "သင်္ဘော",
+      "transliteration": "thin baw",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0444",
+      "en": "airplane",
+      "my": "လေယာဉ်",
+      "transliteration": "lay yin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0445",
+      "en": "walking",
+      "my": "လမ်းလျှောက်ခြင်း",
+      "transliteration": "lan shouk chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0446",
+      "en": "running",
+      "my": "ပြေးခြင်း",
+      "transliteration": "pyay chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0447",
+      "en": "sleeping",
+      "my": "အိပ်ခြင်း",
+      "transliteration": "ate chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0448",
+      "en": "working",
+      "my": "အလုပ်လုပ်ခြင်း",
+      "transliteration": "a lote lote chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0449",
+      "en": "reading",
+      "my": "စာဖတ်ခြင်း",
+      "transliteration": "sar phat chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0450",
+      "en": "writing",
+      "my": "စာရေးခြင်း",
+      "transliteration": "sar yay chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0451",
+      "en": "cooking",
+      "my": "ချက်ပြုတ်ခြင်း",
+      "transliteration": "chet pyote chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0452",
+      "en": "washing clothes",
+      "my": "အဝတ်လျှော်ခြင်း",
+      "transliteration": "a wut shaw chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0453",
+      "en": "bathing",
+      "my": "ရေချိုးခြင်း",
+      "transliteration": "yay cho chin",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0454",
+      "en": "tea shop",
+      "my": "လက်ဖက်ရည်ဆိုင်",
+      "transliteration": "let phet yay sai",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0455",
+      "en": "restaurant / rice shop",
+      "my": "ထမင်းဆိုင်",
+      "transliteration": "hta min sai",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0456",
+      "en": "pharmacy",
+      "my": "ဆေးဆိုင်",
+      "transliteration": "say sai",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0457",
+      "en": "bookshop",
+      "my": "စာအုပ်ဆိုင်",
+      "transliteration": "sar ote sai",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0458",
+      "en": "clothing shop",
+      "my": "အဝတ်အထည်ဆိုင်",
+      "transliteration": "a wut a htay sai",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0459",
+      "en": "gold shop",
+      "my": "ရွှေဆိုင်",
+      "transliteration": "shwe sai",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0460",
+      "en": "barber / hair salon",
+      "my": "ဆံပင်ညှပ်ဆိုင်",
+      "transliteration": "san pin hnyat sai",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0461",
+      "en": "clinic",
+      "my": "ဆေးခန်း",
+      "transliteration": "say khan",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0462",
+      "en": "bank",
+      "my": "ဘဏ်",
+      "transliteration": "ban",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0463",
+      "en": "post office",
+      "my": "စာတိုက်",
+      "transliteration": "sar tite",
+      "category": "daily_life"
+    },
+    {
+      "id": "macci:term/0464",
+      "en": "music",
+      "my": "ဂီတ",
+      "transliteration": "gi ta",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0465",
+      "en": "song",
+      "my": "သီချင်း",
+      "transliteration": "thi chin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0466",
+      "en": "melody",
+      "my": "တေးသွား",
+      "transliteration": "tay thwar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0467",
+      "en": "tune",
+      "my": "သံစဉ်",
+      "transliteration": "than sin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0468",
+      "en": "rhythm",
+      "my": "စည်းဝါး",
+      "transliteration": "si war",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0469",
+      "en": "songwriter / composer",
+      "my": "တေးရေး",
+      "transliteration": "tay yay",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0470",
+      "en": "singer",
+      "my": "အဆိုတော်",
+      "transliteration": "a so taw",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0471",
+      "en": "band / orchestra",
+      "my": "တီးဝိုင်း",
+      "transliteration": "tee wai",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0472",
+      "en": "hsaing waing orchestra",
+      "my": "ဆိုင်းဝိုင်း",
+      "transliteration": "hsai wai",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0473",
+      "en": "hsaing musician",
+      "my": "ဆိုင်းဆရာ",
+      "transliteration": "hsai sa yar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0474",
+      "en": "pat ma gyi drum circle",
+      "my": "ပတ်မကြီး",
+      "transliteration": "pat ma gyi",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0475",
+      "en": "si to short drum",
+      "my": "စည်တို",
+      "transliteration": "si to",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0476",
+      "en": "si shay long drum",
+      "my": "စည်ရှည်",
+      "transliteration": "si shay",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0477",
+      "en": "drum",
+      "my": "ဗုံ",
+      "transliteration": "bon",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0478",
+      "en": "hne reed instrument",
+      "my": "နှဲ",
+      "transliteration": "hne",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0479",
+      "en": "flute",
+      "my": "ပလွေ",
+      "transliteration": "pa lway",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0480",
+      "en": "bamboo flute",
+      "my": "ဝါးပလွေ",
+      "transliteration": "war pa lway",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0481",
+      "en": "saung harp",
+      "my": "စောင်း",
+      "transliteration": "saung",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0482",
+      "en": "gong circle",
+      "my": "မောင်းဆိုင်",
+      "transliteration": "maung hsai",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0483",
+      "en": "kye naung gong chime",
+      "my": "ကြေးနောင်",
+      "transliteration": "kye naung",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0484",
+      "en": "cymbals",
+      "my": "လင်းကွင်း",
+      "transliteration": "lin kwin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0485",
+      "en": "bamboo clappers",
+      "my": "ဝါးလက်ခုပ်",
+      "transliteration": "war let khoke",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0486",
+      "en": "guitar",
+      "my": "ဂစ်တာ",
+      "transliteration": "git tar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0487",
+      "en": "piano",
+      "my": "ပီယာနို",
+      "transliteration": "pi yar no",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0488",
+      "en": "violin / fiddle",
+      "my": "တယော",
+      "transliteration": "ta yaw",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0489",
+      "en": "mandolin",
+      "my": "မယ်ဒလင်",
+      "transliteration": "me da lin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0490",
+      "en": "drum kit",
+      "my": "ဒရမ်",
+      "transliteration": "da ram",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0491",
+      "en": "keyboard (instrument)",
+      "my": "ကီးဘုတ်",
+      "transliteration": "ki bote",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0492",
+      "en": "microphone",
+      "my": "မိုက်ခရိုဖုန်း",
+      "transliteration": "mike kha ro phone",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0493",
+      "en": "speaker",
+      "my": "စပီကာ",
+      "transliteration": "sa pi kar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0494",
+      "en": "earphones",
+      "my": "နားကြပ်",
+      "transliteration": "nar kyat",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0495",
+      "en": "recording",
+      "my": "အသံသွင်းခြင်း",
+      "transliteration": "a than thwin chin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0496",
+      "en": "concert / performance",
+      "my": "ဖျော်ဖြေပွဲ",
+      "transliteration": "phyaw phyay pwe",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0497",
+      "en": "stage",
+      "my": "စင်မြင့်",
+      "transliteration": "sin myint",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0498",
+      "en": "audience",
+      "my": "ပရိသတ်",
+      "transliteration": "pa yeik that",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0499",
+      "en": "clapping / applause",
+      "my": "လက်ခုပ်တီးခြင်း",
+      "transliteration": "let khoke tee chin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0500",
+      "en": "singing",
+      "my": "သီချင်းဆိုခြင်း",
+      "transliteration": "thi chin so chin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0501",
+      "en": "chorus singing",
+      "my": "သံပြိုင်ဆိုခြင်း",
+      "transliteration": "than pyai so chin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0502",
+      "en": "singing competition",
+      "my": "အဆိုပြိုင်ပွဲ",
+      "transliteration": "a so pyai pwe",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0503",
+      "en": "Myanmar traditional song style",
+      "my": "မြန်မာသံ",
+      "transliteration": "myanmar than",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0504",
+      "en": "modern / pop song",
+      "my": "ခေတ်ပေါ်သီချင်း",
+      "transliteration": "khit paw thi chin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0505",
+      "en": "karaoke",
+      "my": "ကာရာအိုကေ",
+      "transliteration": "kar rar o kay",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0506",
+      "en": "musical instrument",
+      "my": "တူရိယာ",
+      "transliteration": "tu yi yar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0507",
+      "en": "string instrument",
+      "my": "ကြိုးတူရိယာ",
+      "transliteration": "kyo tu yi yar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0508",
+      "en": "wind instrument",
+      "my": "လေမှုတ်တူရိယာ",
+      "transliteration": "lay hmote tu yi yar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0509",
+      "en": "percussion instrument",
+      "my": "ရိုက်ခတ်တူရိယာ",
+      "transliteration": "yite khet tu yi yar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0510",
+      "en": "lyrics",
+      "my": "တေးစာသား",
+      "transliteration": "tay sar thar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0511",
+      "en": "chorus / refrain",
+      "my": "သံပြိုင်ပိုဒ်",
+      "transliteration": "than pyai pite",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0512",
+      "en": "background music",
+      "my": "နောက်ခံတေး",
+      "transliteration": "nauk khan tay",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0513",
+      "en": "film song",
+      "my": "ရုပ်ရှင်တေး",
+      "transliteration": "yoke shin tay",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0514",
+      "en": "children's song",
+      "my": "ကလေးသီချင်း",
+      "transliteration": "ka lay thi chin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0515",
+      "en": "love song",
+      "my": "အချစ်သီချင်း",
+      "transliteration": "a chit thi chin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0516",
+      "en": "national anthem",
+      "my": "နိုင်ငံတော်သီချင်း",
+      "transliteration": "nai ngan taw thi chin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0517",
+      "en": "musician",
+      "my": "ဂီတပညာရှင်",
+      "transliteration": "gi ta pyin nyar shin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0518",
+      "en": "art",
+      "my": "အနုပညာ",
+      "transliteration": "a nu pyin nyar",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0519",
+      "en": "artist",
+      "my": "အနုပညာရှင်",
+      "transliteration": "a nu pyin nyar shin",
+      "category": "music"
+    },
+    {
+      "id": "macci:term/0520",
+      "en": "dance",
+      "my": "အက",
+      "transliteration": "a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0521",
+      "en": "dancing",
+      "my": "ကခြင်း",
+      "transliteration": "ka chin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0522",
+      "en": "dancer",
+      "my": "အကသမား",
+      "transliteration": "a ka tha mar",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0523",
+      "en": "dance teacher",
+      "my": "အကဆရာ",
+      "transliteration": "a ka sa yar",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0524",
+      "en": "dance troupe",
+      "my": "အကအဖွဲ့",
+      "transliteration": "a ka a phwe",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0525",
+      "en": "traditional dance",
+      "my": "ရိုးရာအက",
+      "transliteration": "yo yar a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0526",
+      "en": "Myanmar dance",
+      "my": "မြန်မာအက",
+      "transliteration": "myanmar a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0527",
+      "en": "zat theatre dance",
+      "my": "ဇာတ်အက",
+      "transliteration": "zat a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0528",
+      "en": "puppet dance",
+      "my": "ရုပ်သေးအက",
+      "transliteration": "yoke thay a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0529",
+      "en": "elephant dance",
+      "my": "ဆင်အက",
+      "transliteration": "sin a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0530",
+      "en": "peacock dance",
+      "my": "ဒေါင်းအက",
+      "transliteration": "daung a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0531",
+      "en": "bird dance",
+      "my": "ငှက်အက",
+      "transliteration": "nghet a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0532",
+      "en": "flower dance",
+      "my": "ပန်းအက",
+      "transliteration": "pan a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0533",
+      "en": "farmer dance",
+      "my": "လယ်သမားအက",
+      "transliteration": "le tha mar a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0534",
+      "en": "fisherman dance",
+      "my": "တံငါသည်အက",
+      "transliteration": "ta ngar the a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0535",
+      "en": "bamboo dance",
+      "my": "ဝါးညှပ်အက",
+      "transliteration": "war hnyat a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0536",
+      "en": "ozi drum dance",
+      "my": "အိုးစည်အက",
+      "transliteration": "oh si a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0537",
+      "en": "dobat drum dance",
+      "my": "ဒိုးပတ်အက",
+      "transliteration": "do pat a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0538",
+      "en": "Thingyan dance",
+      "my": "သင်္ကြန်အက",
+      "transliteration": "thingyan a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0539",
+      "en": "yein group dance",
+      "my": "ယိမ်းအက",
+      "transliteration": "yein a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0540",
+      "en": "solo dance",
+      "my": "တစ်ကိုယ်တော်အက",
+      "transliteration": "ta ko taw a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0541",
+      "en": "group dance",
+      "my": "အစုအဖွဲ့အက",
+      "transliteration": "a su a phwe a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0542",
+      "en": "couple dance",
+      "my": "စုံတွဲအက",
+      "transliteration": "sone twe a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0543",
+      "en": "hand gesture",
+      "my": "လက်ဟန်",
+      "transliteration": "let han",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0544",
+      "en": "footwork",
+      "my": "ခြေဟန်",
+      "transliteration": "chay han",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0545",
+      "en": "posture",
+      "my": "ကိုယ်ဟန်",
+      "transliteration": "ko han",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0546",
+      "en": "facial expression",
+      "my": "မျက်နှာအမူအရာ",
+      "transliteration": "myet hnar a mu a yar",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0547",
+      "en": "dance costume",
+      "my": "အကဝတ်စုံ",
+      "transliteration": "a ka wut sone",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0548",
+      "en": "headdress",
+      "my": "ခေါင်းဆောင်းတန်ဆာ",
+      "transliteration": "khaung saung ta nar",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0549",
+      "en": "prince costume",
+      "my": "မင်းသားဝတ်စုံ",
+      "transliteration": "min thar wut sone",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0550",
+      "en": "princess costume",
+      "my": "မင်းသမီးဝတ်စုံ",
+      "transliteration": "min tha mee wut sone",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0551",
+      "en": "male theatre lead",
+      "my": "ဇာတ်မင်းသား",
+      "transliteration": "zat min thar",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0552",
+      "en": "female theatre lead",
+      "my": "ဇာတ်မင်းသမီး",
+      "transliteration": "zat min tha mee",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0553",
+      "en": "comedian (zat)",
+      "my": "လူရွှင်တော်",
+      "transliteration": "lu shwin taw",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0554",
+      "en": "theatre stage",
+      "my": "ဇာတ်စင်",
+      "transliteration": "zat sin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0555",
+      "en": "curtain",
+      "my": "ကန့်လန့်ကာ",
+      "transliteration": "kant lant kar",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0556",
+      "en": "backdrop",
+      "my": "နောက်ခံပန်းချီ",
+      "transliteration": "nauk khan pan chi",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0557",
+      "en": "dance practice",
+      "my": "အကလေ့ကျင့်ခန်း",
+      "transliteration": "a ka lay kyint khan",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0558",
+      "en": "keeping rhythm",
+      "my": "စည်းချက်ညီခြင်း",
+      "transliteration": "si chet nyi chin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0559",
+      "en": "step",
+      "my": "ခြေလှမ်း",
+      "transliteration": "chay hlan",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0560",
+      "en": "turning / spinning",
+      "my": "လှည့်ပတ်ခြင်း",
+      "transliteration": "hle pat chin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0561",
+      "en": "jumping",
+      "my": "ခုန်ခြင်း",
+      "transliteration": "khone chin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0562",
+      "en": "bending",
+      "my": "ကွေးညွတ်ခြင်း",
+      "transliteration": "kway hnyut chin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0563",
+      "en": "raising hands",
+      "my": "လက်မြှောက်ခြင်း",
+      "transliteration": "let hmyaut chin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0564",
+      "en": "swaying the waist",
+      "my": "ခါးယမ်းခြင်း",
+      "transliteration": "kha yan chin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0565",
+      "en": "head movement",
+      "my": "ခေါင်းယမ်းခြင်း",
+      "transliteration": "khaung yan chin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0566",
+      "en": "modern dance",
+      "my": "ခေတ်ပေါ်အက",
+      "transliteration": "khit paw a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0567",
+      "en": "hip-hop dance",
+      "my": "ဟစ်ဟော့ပ်အက",
+      "transliteration": "hit hawt a ka",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0568",
+      "en": "traditional performance",
+      "my": "ရိုးရာဖျော်ဖြေမှု",
+      "transliteration": "yo yar phyaw phyay hmu",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0569",
+      "en": "anyeint",
+      "my": "အငြိမ့်",
+      "transliteration": "a nyeint",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0570",
+      "en": "zat theatre",
+      "my": "ဇာတ်သဘင်",
+      "transliteration": "zat tha bin",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0571",
+      "en": "puppet / marionette",
+      "my": "ရုပ်သေး",
+      "transliteration": "yoke thay",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0572",
+      "en": "puppeteer",
+      "my": "ရုပ်သေးဆရာ",
+      "transliteration": "yoke thay sa yar",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0573",
+      "en": "string puppet",
+      "my": "ကြိုးဆွဲရုပ်သေး",
+      "transliteration": "kyo swal yoke thay",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0574",
+      "en": "hand puppet",
+      "my": "လက်ရုပ်သေး",
+      "transliteration": "let yoke thay",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0575",
+      "en": "shadow puppet",
+      "my": "အရိပ်ရုပ်သေး",
+      "transliteration": "a yeik yoke thay",
+      "category": "dance"
+    },
+    {
+      "id": "macci:term/0576",
+      "en": "culture",
+      "my": "ယဉ်ကျေးမှု",
+      "transliteration": "yin kyay hmu",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0577",
+      "en": "tradition",
+      "my": "ရိုးရာ",
+      "transliteration": "yo yar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0578",
+      "en": "custom",
+      "my": "ဓလေ့",
+      "transliteration": "da lay",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0579",
+      "en": "heritage / long tradition",
+      "my": "အစဉ်အလာ",
+      "transliteration": "a sin a lar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0580",
+      "en": "heritage",
+      "my": "အမွေအနှစ်",
+      "transliteration": "a mway a hnit",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0581",
+      "en": "cultural heritage",
+      "my": "ယဉ်ကျေးမှုအမွေအနှစ်",
+      "transliteration": "yin kyay hmu a mway a hnit",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0582",
+      "en": "language",
+      "my": "ဘာသာစကား",
+      "transliteration": "bar thar sa kar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0583",
+      "en": "Burmese language",
+      "my": "မြန်မာဘာသာ",
+      "transliteration": "myanmar bar thar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0584",
+      "en": "Burmese script / literature",
+      "my": "မြန်မာစာ",
+      "transliteration": "myanmar sar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0585",
+      "en": "letter / character",
+      "my": "အက္ခရာ",
+      "transliteration": "et kha yar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0586",
+      "en": "proverb",
+      "my": "စကားပုံ",
+      "transliteration": "sa kar pone",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0587",
+      "en": "riddle",
+      "my": "စကားထာ",
+      "transliteration": "sa kar htar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0588",
+      "en": "story / tale",
+      "my": "ပုံပြင်",
+      "transliteration": "pone pyin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0589",
+      "en": "legend",
+      "my": "ဒဏ္ဍာရီ",
+      "transliteration": "dan dar yi",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0590",
+      "en": "folktale",
+      "my": "ရှေးဟောင်းပုံပြင်",
+      "transliteration": "shay haung pone pyin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0591",
+      "en": "poem",
+      "my": "ကဗျာ",
+      "transliteration": "ka byar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0592",
+      "en": "novel / story",
+      "my": "ဝတ္ထု",
+      "transliteration": "wut htu",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0593",
+      "en": "article / essay",
+      "my": "ဆောင်းပါး",
+      "transliteration": "saung par",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0594",
+      "en": "newspaper",
+      "my": "သတင်းစာ",
+      "transliteration": "tha tin sar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0595",
+      "en": "magazine",
+      "my": "မဂ္ဂဇင်း",
+      "transliteration": "mag ga zin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0596",
+      "en": "film / movie",
+      "my": "ရုပ်ရှင်",
+      "transliteration": "yoke shin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0597",
+      "en": "video",
+      "my": "ဗီဒီယို",
+      "transliteration": "bi di yo",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0598",
+      "en": "photograph",
+      "my": "ဓာတ်ပုံ",
+      "transliteration": "dat pone",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0599",
+      "en": "painting",
+      "my": "ပန်းချီ",
+      "transliteration": "pan chi",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0600",
+      "en": "painter",
+      "my": "ပန်းချီဆရာ",
+      "transliteration": "pan chi sa yar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0601",
+      "en": "handicraft",
+      "my": "လက်မှု",
+      "transliteration": "let hmu",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0602",
+      "en": "craft skill",
+      "my": "လက်မှုပညာ",
+      "transliteration": "let hmu pyin nyar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0603",
+      "en": "weaving craft",
+      "my": "ရက်ကန်းပညာ",
+      "transliteration": "yet kan pyin nyar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0604",
+      "en": "embroidery craft",
+      "my": "ပန်းထိုးပညာ",
+      "transliteration": "pan hto pyin nyar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0605",
+      "en": "goldsmithing",
+      "my": "ရွှေပန်းထိမ်",
+      "transliteration": "shwe pan htein",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0606",
+      "en": "silversmithing",
+      "my": "ငွေပန်းထိမ်",
+      "transliteration": "ngwe pan htein",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0607",
+      "en": "blacksmithing",
+      "my": "သံပန်းထိမ်",
+      "transliteration": "than pan htein",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0608",
+      "en": "pottery",
+      "my": "အိုးလုပ်ငန်း",
+      "transliteration": "oh lote ngan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0609",
+      "en": "earthen pot",
+      "my": "မြေအိုး",
+      "transliteration": "myay oh",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0610",
+      "en": "lacquerware",
+      "my": "ယွန်းထည်",
+      "transliteration": "yun htay",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0611",
+      "en": "lacquer covered bowl",
+      "my": "ယွန်းအုပ်",
+      "transliteration": "yun ote",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0612",
+      "en": "betel box",
+      "my": "ကွမ်းအစ်",
+      "transliteration": "kun it",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0613",
+      "en": "betel quid",
+      "my": "ကွမ်းယာ",
+      "transliteration": "kun yar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0614",
+      "en": "betel leaf",
+      "my": "ကွမ်းရွက်",
+      "transliteration": "kun ywet",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0615",
+      "en": "areca nut",
+      "my": "ကွမ်းသီး",
+      "transliteration": "kun thee",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0616",
+      "en": "hospitality",
+      "my": "ဧည့်ဝတ်ကျေပွန်မှု",
+      "transliteration": "ae wut kyay pun hmu",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0617",
+      "en": "guest",
+      "my": "ဧည့်သည်",
+      "transliteration": "ae the",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0618",
+      "en": "host",
+      "my": "အိမ်ရှင်",
+      "transliteration": "ain shin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0619",
+      "en": "gift",
+      "my": "လက်ဆောင်",
+      "transliteration": "let saung",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0620",
+      "en": "gift giving",
+      "my": "လက်ဆောင်ပေးခြင်း",
+      "transliteration": "let saung pay chin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0621",
+      "en": "greeting",
+      "my": "နှုတ်ဆက်ခြင်း",
+      "transliteration": "hnote set chin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0622",
+      "en": "mingalaba (hello)",
+      "my": "မင်္ဂလာပါ",
+      "transliteration": "mingalar par",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0623",
+      "en": "thank you",
+      "my": "ကျေးဇူးတင်ပါတယ်",
+      "transliteration": "kyay zu tin par te",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0624",
+      "en": "sorry / excuse me",
+      "my": "တောင်းပန်ပါတယ်",
+      "transliteration": "taung pan par te",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0625",
+      "en": "yes (polite)",
+      "my": "ဟုတ်ကဲ့",
+      "transliteration": "hote ke",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0626",
+      "en": "how are you",
+      "my": "နေကောင်းလား",
+      "transliteration": "nay kaung lar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0627",
+      "en": "introduction",
+      "my": "မိတ်ဆက်ခြင်း",
+      "transliteration": "mait set chin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0628",
+      "en": "handshake",
+      "my": "လက်ဆွဲနှုတ်ဆက်ခြင်း",
+      "transliteration": "let swal hnote set chin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0629",
+      "en": "elders",
+      "my": "လူကြီးသူမ",
+      "transliteration": "lu gyi thu ma",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0630",
+      "en": "community",
+      "my": "ရပ်ရွာ",
+      "transliteration": "yat ywar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0631",
+      "en": "village",
+      "my": "ရွာ",
+      "transliteration": "ywar",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0632",
+      "en": "town / city",
+      "my": "မြို့",
+      "transliteration": "myo",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0633",
+      "en": "capital city",
+      "my": "မြို့တော်",
+      "transliteration": "myo taw",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0634",
+      "en": "district",
+      "my": "ခရိုင်",
+      "transliteration": "kha yai",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0635",
+      "en": "region",
+      "my": "တိုင်းဒေသကြီး",
+      "transliteration": "tai day tha gyi",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0636",
+      "en": "state",
+      "my": "ပြည်နယ်",
+      "transliteration": "pyi ne",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0637",
+      "en": "country",
+      "my": "နိုင်ငံ",
+      "transliteration": "nai ngan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0638",
+      "en": "Myanmar",
+      "my": "မြန်မာနိုင်ငံ",
+      "transliteration": "myanmar nai ngan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0639",
+      "en": "history",
+      "my": "သမိုင်း",
+      "transliteration": "tha mai",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0640",
+      "en": "museum",
+      "my": "ပြတိုက်",
+      "transliteration": "pya tite",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0641",
+      "en": "library",
+      "my": "စာကြည့်တိုက်",
+      "transliteration": "sar kyi tite",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0642",
+      "en": "university",
+      "my": "တက္ကသိုလ်",
+      "transliteration": "tet ka tho",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0643",
+      "en": "school",
+      "my": "ကျောင်း",
+      "transliteration": "kyaung",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0644",
+      "en": "education",
+      "my": "ပညာရေး",
+      "transliteration": "pyin nyar yay",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0645",
+      "en": "health",
+      "my": "ကျန်းမာရေး",
+      "transliteration": "kyan mar yay",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0646",
+      "en": "agriculture",
+      "my": "စိုက်ပျိုးရေး",
+      "transliteration": "sike pyo yay",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0647",
+      "en": "livestock raising",
+      "my": "မွေးမြူရေး",
+      "transliteration": "mway myu yay",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0648",
+      "en": "fishing",
+      "my": "တံငါလုပ်ငန်း",
+      "transliteration": "ta ngar lote ngan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0649",
+      "en": "trade / commerce",
+      "my": "ကုန်သွယ်ရေး",
+      "transliteration": "kone thwe yay",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0650",
+      "en": "tourism",
+      "my": "ခရီးသွားလုပ်ငန်း",
+      "transliteration": "kha yi thwar lote ngan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0651",
+      "en": "environment",
+      "my": "သဘာဝပတ်ဝန်းကျင်",
+      "transliteration": "tha bar wa pat wun kyin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0652",
+      "en": "weather / climate",
+      "my": "ရာသီဥတု",
+      "transliteration": "yar thi u tu",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0653",
+      "en": "rainy season",
+      "my": "မိုးရာသီ",
+      "transliteration": "mo yar thi",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0654",
+      "en": "cool season",
+      "my": "ဆောင်းရာသီ",
+      "transliteration": "saung yar thi",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0655",
+      "en": "hot season",
+      "my": "နွေရာသီ",
+      "transliteration": "nway yar thi",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0656",
+      "en": "tree",
+      "my": "သစ်ပင်",
+      "transliteration": "thit pin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0657",
+      "en": "flower",
+      "my": "ပန်း",
+      "transliteration": "pan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0658",
+      "en": "padauk tree",
+      "my": "ပိတောက်ပင်",
+      "transliteration": "pi tauk pin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0659",
+      "en": "teak tree",
+      "my": "ကျွန်းပင်",
+      "transliteration": "kyun pin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0660",
+      "en": "toddy palm tree",
+      "my": "ထန်းပင်",
+      "transliteration": "htan pin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0661",
+      "en": "coconut palm",
+      "my": "အုန်းပင်",
+      "transliteration": "ohn pin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0662",
+      "en": "banana plant",
+      "my": "ငှက်ပျောပင်",
+      "transliteration": "nghet pyaw pin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0663",
+      "en": "mango tree",
+      "my": "သရက်ပင်",
+      "transliteration": "tha yet pin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0664",
+      "en": "banyan tree",
+      "my": "ညောင်ပင်",
+      "transliteration": "nyaung pin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0665",
+      "en": "rain tree",
+      "my": "ကုက္ကိုပင်",
+      "transliteration": "koke ko pin",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0666",
+      "en": "orchid",
+      "my": "သစ်ခွပန်း",
+      "transliteration": "thit khwa pan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0667",
+      "en": "rose",
+      "my": "နှင်းဆီပန်း",
+      "transliteration": "hnin si pan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0668",
+      "en": "jasmine",
+      "my": "စံပယ်ပန်း",
+      "transliteration": "san pe pan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0669",
+      "en": "khayay flower",
+      "my": "ခရေပန်း",
+      "transliteration": "kha yay pan",
+      "category": "cultural"
+    },
+    {
+      "id": "macci:term/0670",
+      "en": "gangaw flower",
+      "my": "ကံ့ကော်ပန်း",
+      "transliteration": "kant kaw pan",
+      "category": "cultural"
+    }
+  ]
+}

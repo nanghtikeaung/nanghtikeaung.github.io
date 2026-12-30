@@ -1,0 +1,49 @@
+{
+  "creator": "Nang Htike Aung",
+  "orcid": "0009-0006-4711-4533",
+  "doi": "10.5281/zenodo.25744373",
+  "version": "1.0.0",
+  "generated": "2026-12-30",
+  "datasets": [
+    {
+      "id": "MACCI-MAIN",
+      "name": "MACCI Main",
+      "count": 10455,
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset",
+      "license": "other (per-record)"
+    },
+    {
+      "id": "MACCI-CLOTHING",
+      "count": 508,
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-clothing"
+    },
+    {
+      "id": "MACCI-THANAKA",
+      "count": 25
+    },
+    {
+      "id": "MACCI-ACHEIK",
+      "count": 10
+    },
+    {
+      "id": "MACCI-THINGYAN",
+      "count": 67
+    },
+    {
+      "id": "MACCI-LACQUERWARE",
+      "count": 17
+    },
+    {
+      "id": "MACCI-PERFORMING-ARTS",
+      "count": 163
+    },
+    {
+      "id": "MACCI-TRADITIONAL-KNOWLEDGE",
+      "count": 670
+    },
+    {
+      "id": "MACCI-ORAL-TRADITIONS",
+      "count": 534
+    }
+  ]
+}
