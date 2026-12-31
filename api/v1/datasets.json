@@ -4,13 +4,13 @@
   "doi": "10.5281/zenodo.25788222",
   "previous_doi": "10.5281/zenodo.25744373",
   "version": "1.1",
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "note": "Subset counts overlap the main dataset and each other; do not sum them. Licences are per record.",
   "datasets": [
     {
       "id": "MACCI-MAIN",
       "name": "MACCI Main",
-      "count": 10617,
+      "count": 10622,
       "unit": "images",
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset",
       "license": "other (per-record)",
@@ -45,6 +45,13 @@
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-thingyan-water-festival"
     },
     {
+      "id": "MACCI-HTAMANE",
+      "name": "Myanmar Htamane",
+      "count": 10,
+      "unit": "images",
+      "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-htamane"
+    },
+    {
       "id": "MACCI-LACQUERWARE",
       "name": "Myanmar Lacquerware",
       "count": 17,
@@ -61,7 +68,7 @@
     {
       "id": "MACCI-TRADITIONAL-KNOWLEDGE",
       "name": "Myanmar Traditional Knowledge",
-      "count": 670,
+      "count": 671,
       "unit": "terms",
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-traditional-knowledge"
     },
