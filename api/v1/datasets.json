@@ -10,7 +10,7 @@
     {
       "id": "MACCI-MAIN",
       "name": "MACCI Main",
-      "count": 10647,
+      "count": 10700,
       "unit": "images",
       "url": "https://huggingface.co/datasets/nanghtikeaung/myanmar-ai-cultural-dataset",
       "license": "other (per-record)",
